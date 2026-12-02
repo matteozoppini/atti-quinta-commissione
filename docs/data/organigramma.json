@@ -586,7 +586,7 @@
    "incarico": "DECR. DIRIG. CENTRO DIREZIONALE n. 16272 del 15-07-2024"
   },
   "04934": {
-   "nome": "ASSISTENZA SANITARIA TERRITORIALE",
+   "nome": "ASSISTENZA SANITARIA TERRITORIALE E COORDINAMENTO INTEGRAZIONE OSPEDALE-TERRITORIO",
    "direzione": "50116",
    "responsabile": "MARINI Monica",
    "incarico": "DECR. DIRIG. CENTRO DIREZIONALE n. 5802 del 24-03-2025"
@@ -603,23 +603,23 @@
    "responsabile": "BIANCALANI Andrea",
    "incarico": "DECR. DIRIG. CENTRO DIREZIONALE n. 19503 del 02-09-2026"
   },
-  "06953": {
-   "nome": "COORDINAMENTO DELLA PROGRAMMAZIONE SANITARIA E SOCIALE , AREE INTERNE E SERVIZIO CIVILE",
-   "direzione": "50116",
-   "responsabile": "CAPORALE Albino",
-   "incarico": "DECR. DIRIG. CENTRO DIREZIONALE n. 7663 del 13-04-2026"
-  },
-  "06921": {
-   "nome": "GESTIONE REGIONALE DEL RISCHIO CLINICO E SICUREZZA DEL PAZIENTE",
-   "direzione": "50116",
-   "responsabile": "MAIELLI Michela",
-   "incarico": "DECR. DIRIG. CENTRO DIREZIONALE n. 19522 del 02-09-2026"
-  },
   "04767": {
    "nome": "INCLUSIONE SOCIALE E INTEGRAZIONE SOCIO-SANITARIA",
    "direzione": "50116",
    "responsabile": "ZANOBINI Alberto",
    "incarico": "DECR. DIRIG. CENTRO DIREZIONALE n. 18864 del 24-08-2026"
+  },
+  "06771": {
+   "nome": "INVESTIMENTI IN AMBITO SANITARIO",
+   "direzione": "50116",
+   "responsabile": "NANNICINI Elisa",
+   "incarico": "DECR. DIRIG. CENTRO DIREZIONALE n. 21336 del 29-09-2026"
+  },
+  "06921": {
+   "nome": "MEDICINA LEGALE, GESTIONE REGIONALE DEL RISCHIO CLINICO E SICUREZZA DEL PAZIENTE",
+   "direzione": "50116",
+   "responsabile": "MAIELLI Michela",
+   "incarico": "DECR. DIRIG. CENTRO DIREZIONALE n. 26284 del 27-11-2026"
   },
   "06003": {
    "nome": "PREVENZIONE, SICUREZZA SUL LAVORO E SANITA' PUBBLICA",
@@ -627,14 +627,14 @@
    "responsabile": "BIANCO Giovanna",
    "incarico": "DECR. DIRIG. CENTRO DIREZIONALE n. 21336 del 29-09-2026"
   },
-  "06771": {
-   "nome": "RICERCA E INVESTIMENTI IN AMBITO SANITARIO",
+  "06953": {
+   "nome": "RICERCA, SUPPORTO AL COORDINAMENTO DELLA PROGRAMMAZIONE SANITARIA E SOCIALE E SERVIZIO CIVILE",
    "direzione": "50116",
-   "responsabile": "NANNICINI Elisa",
-   "incarico": "DECR. DIRIG. CENTRO DIREZIONALE n. 21336 del 29-09-2026"
+   "responsabile": "CAPORALE Albino",
+   "incarico": "DECR. DIRIG. CENTRO DIREZIONALE n. 7663 del 13-04-2026"
   },
   "05886": {
-   "nome": "RISORSE UMANE SSR, FORMAZIONE, RELAZIONI SINDACALI",
+   "nome": "RISORSE UMANE DEL SSR",
    "direzione": "50116",
    "responsabile": "LIPPI Luciano",
    "incarico": "DECR. DIRIG. CENTRO DIREZIONALE n. 25520 del 02-12-2025"
@@ -730,5 +730,5 @@
    "incarico": "DECR. DIRIG. CENTRO DIREZIONALE n. 11458 del 25-05-2026"
   }
  },
- "aggiornato": "2026-11-30T20:40+01:00"
+ "aggiornato": "2026-12-02T04:26+01:00"
 }
