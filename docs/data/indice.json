@@ -1,11 +1,11 @@
 {
  "commissione": "V Commissione - Istruzione, formazione, beni e attivita' culturali",
- "aggiornato": "2026-12-06T01:30+01:00",
+ "aggiornato": "2026-12-06T16:56+01:00",
  "anni": [
   2026
  ],
  "controllo": {
-  "quando": "2026-12-06T01:30+01:00",
+  "quando": "2026-12-06T16:56+01:00",
   "dal": "2026-11-16",
   "al": "2026-12-06",
   "giunta": 135,
@@ -31,6 +31,19 @@
  "novita_quando": "2026-12-04T22:08+01:00",
  "avvisi": [],
  "storico": [
+  {
+   "quando": "2026-12-06T16:56+01:00",
+   "dal": "2026-11-16",
+   "al": "2026-12-06",
+   "giunta": 135,
+   "presidente": 30,
+   "decreti_totali": 1536,
+   "decreti_esaminati": 191,
+   "nuovi": 0,
+   "pertinenti": 0,
+   "verifica": 0,
+   "esclusi": 0
+  },
   {
    "quando": "2026-12-06T01:30+01:00",
    "dal": "2026-11-16",
