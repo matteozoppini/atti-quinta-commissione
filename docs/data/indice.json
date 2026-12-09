@@ -1,36 +1,53 @@
 {
  "commissione": "V Commissione - Istruzione, formazione, beni e attivita' culturali",
- "aggiornato": "2026-12-08T19:58+01:00",
+ "aggiornato": "2026-12-09T22:37+01:00",
  "anni": [
   2026
  ],
  "controllo": {
-  "quando": "2026-12-08T19:58+01:00",
-  "dal": "2026-11-18",
-  "al": "2026-12-08",
+  "quando": "2026-12-09T22:37+01:00",
+  "dal": "2026-11-19",
+  "al": "2026-12-09",
   "giunta": 106,
   "presidente": 27,
-  "decreti_totali": 1332,
+  "decreti_totali": 1354,
   "decreti_esaminati": 159,
-  "nuovi": 0,
-  "pertinenti": 0,
-  "verifica": 0,
-  "esclusi": 0
+  "nuovi": 19,
+  "pertinenti": 12,
+  "verifica": 1,
+  "esclusi": 6
  },
  "novita": [
-  "2026AD030338",
-  "2026AD030410",
-  "2026AD030202",
-  "2026AD030184",
-  "2026AD029114",
-  "2026AD029227",
-  "2026AD029377",
-  "2026AD029382",
-  "2026AD029111"
+  "2026AD030642",
+  "2026AD030649",
+  "2026AD030533",
+  "2026AD030587",
+  "2026AD030589",
+  "2026AD029838",
+  "2026AD029728",
+  "2026AD029509",
+  "2026AD029253",
+  "2026AD029341",
+  "2026AD029106",
+  "2026AD029183",
+  "2026AD029155"
  ],
- "novita_quando": "2026-12-04T22:08+01:00",
+ "novita_quando": "2026-12-09T22:37+01:00",
  "avvisi": [],
  "storico": [
+  {
+   "quando": "2026-12-09T22:37+01:00",
+   "dal": "2026-11-19",
+   "al": "2026-12-09",
+   "giunta": 106,
+   "presidente": 27,
+   "decreti_totali": 1354,
+   "decreti_esaminati": 159,
+   "nuovi": 19,
+   "pertinenti": 12,
+   "verifica": 1,
+   "esclusi": 6
+  },
   {
    "quando": "2026-12-08T19:58+01:00",
    "dal": "2026-11-18",
