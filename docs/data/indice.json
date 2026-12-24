@@ -1,39 +1,53 @@
 {
  "commissione": "V Commissione - Istruzione, formazione, beni e attivita' culturali",
- "aggiornato": "2026-12-24T00:27+01:00",
+ "aggiornato": "2026-12-24T15:17+01:00",
  "anni": [
   2026
  ],
  "controllo": {
-  "quando": "2026-12-24T00:27+01:00",
+  "quando": "2026-12-24T15:17+01:00",
   "dal": "2026-12-04",
   "al": "2026-12-24",
-  "giunta": 120,
+  "giunta": 122,
   "presidente": 17,
-  "decreti_totali": 1449,
-  "decreti_esaminati": 136,
-  "nuovi": 29,
-  "pertinenti": 4,
-  "verifica": 8,
-  "esclusi": 17
+  "decreti_totali": 1599,
+  "decreti_esaminati": 148,
+  "nuovi": 14,
+  "pertinenti": 5,
+  "verifica": 3,
+  "esclusi": 6
  },
  "novita": [
-  "2026DG001967",
-  "2026DG001991",
-  "2026DG002001",
-  "2026DG001829",
-  "2026DG001976",
-  "2026DG001994",
-  "2026DG001963",
-  "2026DG002017",
-  "2026DG002018",
-  "2026DG001845",
-  "2026AD031489",
-  "2026AD031387"
+  "2026AD032357",
+  "2026AD032144",
+  "2026AD032284",
+  "2026AD032256",
+  "2026AD032214",
+  "2026AD032215",
+  "2026AD032218",
+  "2026AD030370"
  ],
- "novita_quando": "2026-12-24T00:27+01:00",
- "avvisi": [],
+ "novita_quando": "2026-12-24T15:17+01:00",
+ "avvisi": [
+  {
+   "quando": "2026-12-24T15:17+01:00",
+   "testo": "Ricerca D del 04/12/2026  ha restituito 200 risultati (limite della banca dati): possibile troncamento, coperto dalle ricerche per dirigente."
+  }
+ ],
  "storico": [
+  {
+   "quando": "2026-12-24T15:17+01:00",
+   "dal": "2026-12-04",
+   "al": "2026-12-24",
+   "giunta": 122,
+   "presidente": 17,
+   "decreti_totali": 1599,
+   "decreti_esaminati": 148,
+   "nuovi": 14,
+   "pertinenti": 5,
+   "verifica": 3,
+   "esclusi": 6
+  },
   {
    "quando": "2026-12-24T00:27+01:00",
    "dal": "2026-12-04",
