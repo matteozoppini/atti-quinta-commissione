@@ -1,41 +1,43 @@
 {
  "commissione": "V Commissione - Istruzione, formazione, beni e attivita' culturali",
- "aggiornato": "2026-12-29T03:03+01:00",
+ "aggiornato": "2026-12-29T16:22+01:00",
  "anni": [
   2026
  ],
  "controllo": {
-  "quando": "2026-12-29T03:03+01:00",
+  "quando": "2026-12-29T16:22+01:00",
   "dal": "2026-12-09",
   "al": "2026-12-29",
-  "giunta": 124,
-  "presidente": 18,
-  "decreti_totali": 1535,
-  "decreti_esaminati": 146,
-  "nuovi": 0,
-  "pertinenti": 0,
-  "verifica": 0,
-  "esclusi": 0
+  "giunta": 154,
+  "presidente": 29,
+  "decreti_totali": 1643,
+  "decreti_esaminati": 148,
+  "nuovi": 43,
+  "pertinenti": 5,
+  "verifica": 13,
+  "esclusi": 25
  },
  "novita": [
-  "2026AP000346",
-  "2026AD032305",
-  "2026AD032146",
-  "2026AD032248",
-  "2026AD032288",
-  "2026AD032311",
-  "2026AD032047",
-  "2026AD031681",
-  "2026AD031379",
-  "2026AD031405",
-  "2026AD031414",
-  "2026AD031000",
-  "2026AD031262",
-  "2026AD031393",
-  "2026AD031417",
-  "2026AD031294"
+  "2026AP000294",
+  "2026AP000331",
+  "2026AP000321",
+  "2026AP000152",
+  "2026AP000285",
+  "2026AP000297",
+  "2026AD032574",
+  "2026DG002041",
+  "2026DG001993",
+  "2026DG002023",
+  "2026DG001986",
+  "2026DG002025",
+  "2026DG002028",
+  "2026DG002047",
+  "2026DG002051",
+  "2026DG002050",
+  "2026DG002027",
+  "2026AD031758"
  ],
- "novita_quando": "2026-12-28T18:10+01:00",
+ "novita_quando": "2026-12-29T16:22+01:00",
  "avvisi": [
   {
    "quando": "2026-12-24T15:17+01:00",
@@ -43,6 +45,19 @@
   }
  ],
  "storico": [
+  {
+   "quando": "2026-12-29T16:22+01:00",
+   "dal": "2026-12-09",
+   "al": "2026-12-29",
+   "giunta": 154,
+   "presidente": 29,
+   "decreti_totali": 1643,
+   "decreti_esaminati": 148,
+   "nuovi": 43,
+   "pertinenti": 5,
+   "verifica": 13,
+   "esclusi": 25
+  },
   {
    "quando": "2026-12-29T03:03+01:00",
    "dal": "2026-12-09",
