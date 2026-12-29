@@ -1,21 +1,21 @@
 {
  "commissione": "V Commissione - Istruzione, formazione, beni e attivita' culturali",
- "aggiornato": "2026-12-29T16:22+01:00",
+ "aggiornato": "2026-12-30T00:53+01:00",
  "anni": [
   2026
  ],
  "controllo": {
-  "quando": "2026-12-29T16:22+01:00",
-  "dal": "2026-12-09",
-  "al": "2026-12-29",
+  "quando": "2026-12-30T00:53+01:00",
+  "dal": "2026-12-10",
+  "al": "2026-12-30",
   "giunta": 154,
   "presidente": 29,
-  "decreti_totali": 1643,
-  "decreti_esaminati": 148,
-  "nuovi": 43,
-  "pertinenti": 5,
-  "verifica": 13,
-  "esclusi": 25
+  "decreti_totali": 1529,
+  "decreti_esaminati": 136,
+  "nuovi": 0,
+  "pertinenti": 0,
+  "verifica": 0,
+  "esclusi": 0
  },
  "novita": [
   "2026AP000294",
@@ -45,6 +45,19 @@
   }
  ],
  "storico": [
+  {
+   "quando": "2026-12-30T00:53+01:00",
+   "dal": "2026-12-10",
+   "al": "2026-12-30",
+   "giunta": 154,
+   "presidente": 29,
+   "decreti_totali": 1529,
+   "decreti_esaminati": 136,
+   "nuovi": 0,
+   "pertinenti": 0,
+   "verifica": 0,
+   "esclusi": 0
+  },
   {
    "quando": "2026-12-29T16:22+01:00",
    "dal": "2026-12-09",
@@ -811,19 +824,6 @@
    "pertinenti": 0,
    "verifica": 0,
    "esclusi": 0
-  },
-  {
-   "quando": "2026-11-22T19:02+01:00",
-   "dal": "2026-11-02",
-   "al": "2026-11-22",
-   "giunta": 135,
-   "presidente": 9,
-   "decreti_totali": 1506,
-   "decreti_esaminati": 173,
-   "nuovi": 317,
-   "pertinenti": 98,
-   "verifica": 65,
-   "esclusi": 154
   }
  ],
  "perimetro": {
